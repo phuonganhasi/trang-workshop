@@ -1,11 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, CalendarDays, Check, Gift, Play, Sparkles, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import workshopCoverAsset from "@/assets/workshop-cover.png.asset.json";
-import speakerPortraitAsset from "@/assets/phong-menly-portrait.png.asset.json";
+import workshopHero from "@/assets/workshop-hero.jpg";
 
-const workshopHero = workshopCoverAsset.url;
-const speakerPortrait = speakerPortraitAsset.url;
+const speakerPortrait = workshopHero;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -72,7 +70,7 @@ function Index() {
 
         <div className="workshop-rise group relative mt-10 [animation-delay:200ms]">
           <div className="absolute -inset-1 rounded-xl bg-primary/20 opacity-30 blur-xl transition-opacity duration-700 group-hover:opacity-60" />
-          <img src={workshopHero} alt="Phong Menly giới thiệu ChatGPT Images 2.5" width={1366} height={768} className="relative aspect-video w-full rounded-lg border border-primary/20 object-cover shadow-2xl" />
+          <img src={workshopHero} alt="Phương Anh ASI giới thiệu workshop AI Agent" width={1366} height={768} className="relative aspect-video w-full rounded-lg border border-primary/20 object-cover shadow-2xl" />
           <div className="absolute bottom-3 left-3 flex items-center gap-2 rounded-md bg-foreground/90 px-3 py-2 font-mono text-[10px] uppercase text-background backdrop-blur sm:bottom-5 sm:left-5">
             <Sparkles className="size-3 text-primary" /> AI Agent thực chiến
           </div>
@@ -117,10 +115,10 @@ function Index() {
             <div className="flex flex-col items-center gap-8 rounded-lg bg-background p-6 sm:flex-row sm:p-8">
               <div className="relative shrink-0">
                 <div className="workshop-pulse absolute -inset-3 rounded-full bg-primary/15" />
-                <img src={speakerPortrait} alt="Chân dung diễn giả Phong Menly" width={768} height={768} loading="lazy" className="relative size-40 rounded-full border-4 border-card object-cover object-top shadow-lg sm:size-48" />
+                <img src={speakerPortrait} alt="Chân dung diễn giả Phương Anh ASI" width={768} height={768} loading="lazy" className="relative size-40 rounded-full border-4 border-card object-cover object-[62%_35%] shadow-lg sm:size-48" />
               </div>
               <div className="min-w-0 text-center sm:text-left">
-                <h3 className="font-display text-4xl font-normal uppercase leading-none">Phong Menly</h3>
+                <h3 className="font-display text-4xl font-normal uppercase leading-none">Phương Anh ASI</h3>
                 <p className="mt-2 font-mono text-sm uppercase text-primary">KOL AI & Vibe Coding</p>
                 <div className="my-5 flex flex-wrap justify-center gap-2 sm:justify-start">
                   {["AI Expert", "Creator", "Vibe Coding"].map((tag) => <span key={tag} className="rounded-full bg-secondary px-3 py-1 text-[10px] font-bold uppercase text-secondary-foreground">{tag}</span>)}

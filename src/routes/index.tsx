@@ -140,10 +140,10 @@ function Index() {
             </div>
             <span className="hidden rounded-full border border-primary/30 bg-primary/10 px-3 py-1 font-mono text-[10px] uppercase text-primary sm:block">Exclusive</span>
           </div>
-          <a href="https://www.youtube.com/watch?v=K2H9p7IGhdo" target="_blank" rel="noreferrer" className="group relative block aspect-video overflow-hidden rounded-lg border border-background/10" aria-label="Xem video giới thiệu workshop trên YouTube">
+          <div className="group relative block aspect-video overflow-hidden rounded-lg border border-background/10">
             <img src={workshopHero} alt="Ảnh xem trước video workshop AI Agent" width={1280} height={720} loading="lazy" className="h-full w-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-[1.02]" />
             <span className="absolute inset-0 grid place-items-center"><span className="grid size-16 place-items-center rounded-full bg-primary text-primary-foreground shadow-xl transition-transform group-hover:scale-110"><Play className="ml-1 size-6 fill-current" /></span></span>
-          </a>
+          </div>
         </div>
       </section>
 

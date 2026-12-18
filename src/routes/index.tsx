@@ -31,7 +31,7 @@ const benefits = [
 function RegisterButton({ label = "Nhận vé & miễn phí tài nguyên" }: { label?: string }) {
   return (
     <Button asChild variant="workshop" size="workshop" className="w-full max-w-md rounded-lg">
-      <a href="#register">{label}<ArrowUpRight aria-hidden="true" /></a>
+      <a href="https://zalo.me/0911622777" target="_blank" rel="noreferrer">{label}<ArrowUpRight aria-hidden="true" /></a>
     </Button>
   );
 }
